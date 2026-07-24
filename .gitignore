@@ -1,0 +1,4 @@
+# Release assets are published by the automated workflow, not committed to this repository.
+*.exe
+*.exe.sig
+latest.json
